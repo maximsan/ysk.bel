@@ -1,8 +1,8 @@
 # Project glossary
 
-Definitions for **terms, patterns, and jargon** used in this repository—UI, accessibility, content, publishing words, tooling, or anything else worth explaining in one place.
+Definitions for **terms** used in this repository—UI, accessibility, content, publishing words, tooling, or anything else worth explaining in one place.
 
-Many entries below started with **Phase 1** (footer/colophon) and **Phase 2** (accessibility, drawer behavior) from [`header-footer-ui-plan.md`](header-footer-ui-plan.md). Add new headings as needed; the **What / Why / Where** shape is optional but works well for implementation-linked concepts.
+Add new headings as needed; the **What / Why / Where** shape is optional but works well for implementation-linked concepts.
 
 ---
 
@@ -57,7 +57,7 @@ Many entries below started with **Phase 1** (footer/colophon) and **Phase 2** (a
 
 ### Colophon footer
 
-**Word:** *Colophon* comes from publishing: the short note at the **end** of a book about who produced it and how. On websites people use it informally for a **small closing strip**—identity, credits, light navigation—not the main calls to action.
+**Word:** _Colophon_ comes from publishing: the short note at the **end** of a book about who produced it and how. On websites people use it informally for a **small closing strip**—identity, credits, light navigation—not the main calls to action.
 
 **What (this site):** A short **closing** strip at the bottom: who/what the site is, optional neutral links, credits—not a second row of “call us on WhatsApp” buttons.
 
@@ -89,7 +89,7 @@ Many entries below started with **Phase 1** (footer/colophon) and **Phase 2** (a
 
 ### Scrim
 
-**Word:** In UI, a *scrim* is a **semi-transparent layer** over the page (usually a dark tint) that **dims** whatever sits behind a modal, drawer, or dialog so the top layer reads as “in front.” The English word comes from theater/film (a light‑softening cloth); design systems such as **Material Design** reused it for these overlays.
+**Word:** In UI, a _scrim_ is a **semi-transparent layer** over the page (usually a dark tint) that **dims** whatever sits behind a modal, drawer, or dialog so the top layer reads as “in front.” The English word comes from theater/film (a light‑softening cloth); design systems such as **Material Design** reused it for these overlays.
 
 **What (menu on this site):** A **full-viewport** scrim lives **behind** the slide-out navigation and **above** the page. It is not the drawer itself—only the dimmed sheet you tap to dismiss.
 
