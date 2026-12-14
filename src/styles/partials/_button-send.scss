@@ -1,6 +1,8 @@
+@use "../modules/constants";
+
 .btn-send {
   color: var(--white);
-  background: $brown;
+  background: constants.$brown;
 
   &:focus {
     outline: 0;
