@@ -72,7 +72,7 @@
   "author": "maximsan",
   "license": "MIT",
   "engines": {
-    "node": "20.x"
+    "node": "26.x"
   },
   "volta": {
     "node": "26.15.0",
