@@ -46,10 +46,10 @@
     "popper.js": "1.16.1"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.6",
-    "@axe-core/playwright": "^4.12.1",
+    "@11ty/eleventy": "3.1.8",
+    "@axe-core/playwright": "4.14.1",
     "@eslint-community/eslint-plugin-eslint-comments": "^4.7.2",
-    "@playwright/test": "^1.61.1",
+    "@playwright/test": "1.66.0",
     "@shopify/prettier-plugin-liquid": "^1.10.3",
     "bootstrap": "4.5.3",
     "dotenv": "^17.4.2",
