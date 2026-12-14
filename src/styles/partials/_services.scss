@@ -1,3 +1,5 @@
+@use "../modules/mixins";
+
 /*
  * Services / packages section (`services.liquid`).
  *
@@ -198,7 +200,7 @@
           }
 
           &-text {
-            @include flex-column;
+            @include mixins.flex-column;
 
             flex: 1 1 280px;
             align-items: center;
@@ -253,7 +255,7 @@
         padding-bottom: 0;
 
         .col-12 {
-          @include flex-column;
+          @include mixins.flex-column;
 
           align-items: center;
         }
@@ -377,7 +379,7 @@
           }
 
           &-subrubric {
-            @include flex-column;
+            @include mixins.flex-column;
 
             align-items: center;
             margin: 1rem 0;
@@ -443,7 +445,7 @@
           }
 
           &-text {
-            @include flex-column;
+            @include mixins.flex-column;
 
             align-items: center;
             max-width: 260px;

@@ -1,3 +1,5 @@
+@use "../modules/mixins";
+
 /*
  * `.cta` — shared button / link styles for hero, banners, and modals.
  *
@@ -39,7 +41,7 @@
     transform var(--motion-link-hover-duration) var(--motion-ease-out),
     box-shadow var(--motion-link-hover-duration) var(--motion-ease-out);
 
-  @include outline;
+  @include mixins.outline;
 
   @media (prefers-reduced-motion: reduce) {
     transition: none;
