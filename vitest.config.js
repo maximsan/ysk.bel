@@ -1,16 +1,14 @@
-import path from 'node:path';
-import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'vitest/config';
 
-const root = path.dirname(fileURLToPath(import.meta.url));
+import { IMPORT_ALIASES } from './scripts/import-aliases.js';
 
 export default defineConfig({
   resolve: {
-    alias: {
-      '@constants': path.join(root, 'src/scripts/constants'),
-      '@scripts': path.join(root, 'src/scripts'),
-      '@data': path.join(root, 'src/data'),
-    },
+    // Vite matches a string alias as a whole path segment, so `@data` (not `@data/`).
+    alias: IMPORT_ALIASES.map(({ prefix, folder }) => ({
+      find: prefix.replace(/\/$/, ''),
+      replacement: folder,
+    })),
   },
   test: {
     environment: 'happy-dom',

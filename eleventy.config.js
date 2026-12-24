@@ -5,24 +5,18 @@ import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import esbuild from 'esbuild';
 
+import { IMPORT_ALIASES, aliasedFilePath } from './scripts/import-aliases.js';
+
 const repoRoot = path.dirname(fileURLToPath(import.meta.url));
 const isProductionBuild = process.env.NODE_ENV === 'production';
 
 function pathAliasesEsbuildPlugin() {
-  const constantsRoot = path.join(repoRoot, 'src/scripts/constants');
-  const scriptsRoot = path.join(repoRoot, 'src/scripts');
-  const dataRoot = path.join(repoRoot, 'src/data');
+  const aliasPrefixes = IMPORT_ALIASES.map(({ prefix }) => prefix).join('|');
   return {
     name: 'path-aliases',
     setup(build) {
-      build.onResolve({ filter: /^@constants\// }, (args) => ({
-        path: path.join(constantsRoot, args.path.slice('@constants/'.length)),
-      }));
-      build.onResolve({ filter: /^@scripts\// }, (args) => ({
-        path: path.join(scriptsRoot, args.path.slice('@scripts/'.length)),
-      }));
-      build.onResolve({ filter: /^@data\// }, (args) => ({
-        path: path.join(dataRoot, args.path.slice('@data/'.length)),
+      build.onResolve({ filter: new RegExp(`^(${aliasPrefixes})`) }, (args) => ({
+        path: aliasedFilePath(args.path),
       }));
     },
   };
