@@ -3,45 +3,29 @@
  * esbuild (Eleventy bundle) and Vitest. Preload with:
  * `node --import ./scripts/import-aliases-hooks.js …` (from repo root);
  * see `scripts/run-with-import-aliases.js`.
+ * Keep the folders in sync with `jsconfig.json` and `vitest.config.js`.
  */
-import { register } from 'node:module';
+import { registerHooks } from 'node:module';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 
-register(import.meta.url, import.meta.url);
-
 const cwd = process.cwd();
 
-export async function resolve(specifier, context, nextResolve) {
-  if (specifier.startsWith('@constants/')) {
-    const filePath = path.join(
-      cwd,
-      'src/scripts/constants',
-      specifier.slice('@constants/'.length),
-    );
+const ALIAS_FOLDERS = {
+  '@constants/': 'src/scripts/constants',
+  '@scripts/': 'src/scripts',
+  '@data/': 'src/data',
+};
 
-    return { url: pathToFileURL(filePath).href, shortCircuit: true };
-  }
+registerHooks({
+  resolve(specifier, context, nextResolve) {
+    for (const [prefix, folder] of Object.entries(ALIAS_FOLDERS)) {
+      if (specifier.startsWith(prefix)) {
+        const filePath = path.join(cwd, folder, specifier.slice(prefix.length));
+        return { url: pathToFileURL(filePath).href, shortCircuit: true };
+      }
+    }
 
-  if (specifier.startsWith('@scripts/')) {
-    const filePath = path.join(
-      cwd,
-      'src/scripts',
-      specifier.slice('@scripts/'.length),
-    );
-
-    return { url: pathToFileURL(filePath).href, shortCircuit: true };
-  }
-
-  if (specifier.startsWith('@data/')) {
-    const filePath = path.join(
-      cwd,
-      'src/data',
-      specifier.slice('@data/'.length),
-    );
-
-    return { url: pathToFileURL(filePath).href, shortCircuit: true };
-  }
-
-  return nextResolve(specifier, context);
-}
+    return nextResolve(specifier, context);
+  },
+});
