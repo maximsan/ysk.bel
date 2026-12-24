@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 
-import { initCooperationViberDesktopFallback } from '@scripts/helpers/viberCooperationLink.js';
+import { switchViberLinkToChatOnPhones } from '@scripts/helpers/viberCooperationLink.js';
 
 const WEB_HREF = 'https://www.viber.com/ru/download/';
 const APP_HREF = 'viber://chat?number=375291495989';
@@ -23,7 +23,7 @@ function stubMobileClient(mobile) {
   vi.stubGlobal('navigator', { ...navigator, userAgentData: { mobile } });
 }
 
-describe('initCooperationViberDesktopFallback', () => {
+describe('switchViberLinkToChatOnPhones', () => {
   afterEach(() => {
     vi.unstubAllGlobals();
     document.body.innerHTML = '';
@@ -33,7 +33,7 @@ describe('initCooperationViberDesktopFallback', () => {
     const link = renderViberLink();
     stubMobileClient(false);
 
-    initCooperationViberDesktopFallback();
+    switchViberLinkToChatOnPhones();
 
     expect(link.getAttribute('href')).toBe(WEB_HREF);
     expect(link.getAttribute('aria-label')).toBe(WEB_LABEL);
@@ -43,7 +43,7 @@ describe('initCooperationViberDesktopFallback', () => {
     const link = renderViberLink();
     stubMobileClient(true);
 
-    initCooperationViberDesktopFallback();
+    switchViberLinkToChatOnPhones();
 
     expect(link.getAttribute('href')).toBe(APP_HREF);
     expect(link.hasAttribute('aria-label')).toBe(false);

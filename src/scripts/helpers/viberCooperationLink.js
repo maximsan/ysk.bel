@@ -17,7 +17,7 @@ function isLikelyMobileOrTabletClient() {
   );
 }
 
-export function initCooperationViberDesktopFallback() {
+export function switchViberLinkToChatOnPhones() {
   if (!isLikelyMobileOrTabletClient()) {
     return;
   }
