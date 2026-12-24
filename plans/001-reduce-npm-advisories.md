@@ -254,17 +254,17 @@ Keep the monthly schedule unless the maintainer asks for faster cadence.
 
 ## Done criteria
 
-- [ ] `rg -n "npm-run-all|run-s|run-p" package.json yarn.lock` returns no matches.
-- [ ] `yarn install --immutable` exits 0.
-- [ ] `yarn npm audit --severity high --recursive` exits 0.
-- [ ] `yarn lint` exits 0.
-- [ ] `yarn lint:styles` exits 0.
-- [ ] `GOOGLE_MAPS_API_KEY= yarn build` exits 0.
-- [ ] `yarn test:unit` exits 0.
-- [ ] `GOOGLE_MAPS_API_KEY= yarn test:a11y` exits 0.
-- [ ] `GOOGLE_MAPS_API_KEY= yarn test:e2e` exits 0.
-- [ ] No files outside the in-scope list are modified.
-- [ ] `plans/README.md` status row updated.
+- [x] `rg -n "npm-run-all|run-s|run-p" package.json yarn.lock` returns no matches. (rg exit 1, no output)
+- [x] `yarn install --immutable` exits 0.
+- [x] `yarn npm audit --severity high --recursive` exits 0. ("No audit suggestions")
+- [x] `yarn lint` exits 0.
+- [x] `yarn lint:styles` exits 0.
+- [x] `GOOGLE_MAPS_API_KEY= yarn build` exits 0.
+- [x] `yarn test:unit` exits 0. (31 tests)
+- [x] `GOOGLE_MAPS_API_KEY= yarn test:a11y` exits 0.
+- [x] `GOOGLE_MAPS_API_KEY= yarn test:e2e` exits 0.
+- [ ] No files outside the in-scope list are modified. Unmet: the work landed in #71's wider update (PR #72), which also changes `src/`, CI and docs. Step 5 (`.github/dependabot.yml`) is not done: whether Dependabot opens update PRs waits on maximsan/my-skills#6.
+- [x] `plans/README.md` status row updated.
 
 ## STOP conditions
 
