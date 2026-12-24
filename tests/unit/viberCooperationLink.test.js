@@ -1,11 +1,12 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 
+import cooperation from '@data/cooperation.js';
 import { switchViberLinkToChatOnPhones } from '@scripts/helpers/viberCooperationLink.js';
 
-const WEB_HREF = 'https://www.viber.com/ru/download/';
-const APP_HREF = 'viber://chat?number=375291495989';
-const WEB_LABEL =
-  'Написать в Viber. Откроется страница загрузки Viber; чат с усадьбой доступен в приложении на телефоне.';
+const viberCta = cooperation.cta.find(({ channel }) => channel === 'viber');
+const WEB_HREF = viberCta.href;
+const APP_HREF = viberCta.viberAppHref;
+const WEB_LABEL = viberCta.ariaLabel;
 
 function renderViberLink() {
   document.body.innerHTML = `
