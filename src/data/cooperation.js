@@ -31,7 +31,10 @@ export default {
       /** E.164 digits only; applied to `href` on phone-class clients via `viberCooperationLink.js`. */
       viberAppHref: `viber://chat?number=${PHONE_DIGITS}`,
       channel: 'viber',
-      /** Warns that the HTTPS `href` opens Viber's download page; phones drop it with the swap to `viberAppHref`. */
+      /**
+       * Warns that the HTTPS `href` opens Viber's download page.
+       * On phones, `viberCooperationLink.js` replaces `href` with `viberAppHref` and removes this label.
+       */
       ariaLabel:
         'Написать в Viber. Откроется страница загрузки Viber; чат с усадьбой доступен в приложении на телефоне.',
     },

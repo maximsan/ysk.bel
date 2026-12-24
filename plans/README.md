@@ -8,7 +8,7 @@ honor its STOP conditions, and update your row when done.
 
 | Plan | Title | Priority | Effort | Depends on | Status |
 | --- | --- | --- | --- | --- | --- |
-| 001 | Reduce high and critical npm advisories | P1 | M | - | DONE (#71; step 5, Dependabot PR limit, waits on maximsan/my-skills#6) |
+| 001 | Reduce high and critical npm advisories | P1 | M | - | DONE in #71. Step 5, the Dependabot setting that turns update PRs back on, waits on maximsan/my-skills#6 |
 | 002 | Pin GitHub Actions to immutable commits | P1 | S | - | TODO |
 | 003 | Add response-hardening headers | P1 | M | - | TODO |
 | 004 | Harden deploy script inputs | P1 | S | - | TODO |
