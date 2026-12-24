@@ -41,19 +41,17 @@ export default {
   heroEyebrow: 'Минская область · Логойский р-н',
   /**
    * Hero button pair (styles: `_cta.scss`).
-   *   • `primary` — main conversion (usually `tel:`); label can be shortened if `ariaLabel` carries the rest.
+   *   • `primary` — main conversion (usually `tel:`). Screen readers read `label`, so it must say the whole action.
    *   • `secondary` — soft anchor deeper on the page.
    */
   heroCta: {
     primary: {
       label: `Забронировать · ${PHONE_DISPLAY}`,
       href: `tel:${PHONE_DIGITS}`,
-      ariaLabel: `Позвонить по номеру ${PHONE_DISPLAY} чтобы забронировать`,
     },
     secondary: {
       label: 'Посмотреть услуги',
       href: '#services',
-      ariaLabel: 'Перейти к разделу услуг',
     },
   },
   /**

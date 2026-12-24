@@ -23,7 +23,6 @@ export default {
       label: 'Написать в WhatsApp',
       href: `https://wa.me/${PHONE_DIGITS}`,
       channel: 'whatsapp',
-      ariaLabel: 'Открыть WhatsApp-чат с усадьбой',
     },
     {
       variant: 'ghost',
@@ -32,16 +31,15 @@ export default {
       /** E.164 digits only; applied to `href` on phone-class clients via `viberCooperationLink.js`. */
       viberAppHref: `viber://chat?number=${PHONE_DIGITS}`,
       channel: 'viber',
-      ariaLabel: 'Открыть Viber-чат с усадьбой',
-      ariaLabelWeb:
-        'Перейти на страницу загрузки Viber. Чат с усадьбой доступен в приложении на телефоне.',
+      /** Warns that the HTTPS `href` opens Viber's download page; phones drop it with the swap to `viberAppHref`. */
+      ariaLabel:
+        'Написать в Viber. Откроется страница загрузки Viber; чат с усадьбой доступен в приложении на телефоне.',
     },
     {
       variant: 'ghost',
       label: `Позвонить · ${PHONE_DISPLAY}`,
       href: `tel:+${PHONE_DIGITS}`,
       channel: 'tel',
-      ariaLabel: `Позвонить по номеру ${PHONE_DISPLAY}`,
     },
   ],
 };
