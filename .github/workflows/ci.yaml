@@ -34,6 +34,7 @@ jobs:
               - '500.html'
               - 'tests/visual/**'
               - 'playwright.config.js'
+              - 'scripts/import-aliases.js'
               - 'scripts/import-aliases-hooks.js'
               - 'scripts/run-with-import-aliases.js'
               - 'jsconfig.json'
