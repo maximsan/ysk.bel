@@ -1,19 +1,14 @@
 name: Setup Yarn + Playwright Chromium
 description: Node (Yarn cache), immutable install, Playwright browser cache, Chromium with system deps
 
-inputs:
-  node-version:
-    description: Node.js major version
-    required: false
-    default: '26.x'
-
 runs:
   using: composite
   steps:
     - name: Setup Node.js
       uses: actions/setup-node@v7
       with:
-        node-version: ${{ inputs.node-version }}
+        # Reads `volta.node`, then `engines.node`, from package.json.
+        node-version-file: package.json
         cache: yarn
 
     - name: Install dependencies
