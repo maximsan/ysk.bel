@@ -7,11 +7,11 @@ Static marketing site for **Усадьба Серебряный Карась** (
 - **SSG:** [Eleventy](https://www.11ty.dev/) 3.x (`eleventy.config.js`)
 - **Templates:** Liquid
 - **Styles:** Sass/SCSS
-- **Client JS:** esbuild bundles **`src/scripts/index.js` only**; that file imports Bootstrap, `main`, PhotoSwipe. No Babel in the build pipeline.
+- **Client JS:** esbuild bundles **`src/scripts/index.js` only**; that file imports `main` and PhotoSwipe. No Babel in the build pipeline.
 - **Import aliases:** Check out `jsconfig.json`.
-- **Libraries:** Bootstrap 4, jQuery, Popper 1.x, PhotoSwipe 5
+- **Libraries:** PhotoSwipe 5. Bootstrap is CSS only: a copied Bootstrap 4.1.1 file, `src/styles/bootstrap.css`, not an npm package.
 - **E2E:** [Playwright](https://playwright.dev/) (`playwright.config.js`) — builds the site and serves `dist/` via `serve` during tests.
-- **Runtime:** Node **20.x** (`package.json` `engines`).
+- **Runtime:** the Node version in `package.json` `engines`.
 - **Yarn Berry 4** (`.yarn/releases/`, `nodeLinker: node-modules`).
 - **Lint:** ESLint flat config ([`eslint.config.js`](eslint.config.js)) with [`@eslint-community/eslint-plugin-eslint-comments`](https://github.com/eslint-community/eslint-plugin-eslint-comments) — directive hygiene only (`eslint-disable`, etc.). **Styles:** Stylelint on `src/styles/**/*.scss` (`yarn lint:styles`).
 
