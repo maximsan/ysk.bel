@@ -63,7 +63,7 @@ LOCAL_PATH=dist
 
 ```markdown
 <!-- README.md:61-63 -->
-Scripts: `deploy`, `deploy:rb` (`./deploy.sh` only), `deploy:all` - see [`package.json`](package.json).
+Script: `deploy` builds the site, then runs `./deploy.sh`. See [`package.json`](package.json).
 Repo secrets (`LOCAL_PATH`, SSH, remote paths) must match the artifact layout (typically `dist` or `./dist`).
 ```
 
