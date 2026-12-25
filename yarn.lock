@@ -76,7 +76,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@11ty/eleventy@npm:3.2.0":
+"@11ty/eleventy@npm:^3.2.0":
   version: 3.2.0
   resolution: "@11ty/eleventy@npm:3.2.0"
   dependencies:
@@ -173,7 +173,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@axe-core/playwright@npm:4.14.1":
+"@axe-core/playwright@npm:^4.14.1":
   version: 4.14.1
   resolution: "@axe-core/playwright@npm:4.14.1"
   dependencies:
@@ -804,7 +804,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@playwright/test@npm:1.66.1":
+"@playwright/test@npm:^1.66.1":
   version: 1.66.1
   resolution: "@playwright/test@npm:1.66.1"
   dependencies:
@@ -1843,7 +1843,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"esbuild@npm:0.28.2":
+"esbuild@npm:^0.28.2":
   version: 0.28.2
   resolution: "esbuild@npm:0.28.2"
   dependencies:
@@ -2702,7 +2702,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lighthouse@npm:13.9.1":
+"lighthouse@npm:^13.9.1":
   version: 13.9.1
   resolution: "lighthouse@npm:13.9.1"
   dependencies:
@@ -3293,7 +3293,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"playwright-core@npm:1.66.1":
+"playwright-core@npm:1.66.1, playwright-core@npm:^1.66.1":
   version: 1.66.1
   resolution: "playwright-core@npm:1.66.1"
   bin:
@@ -3600,7 +3600,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sass@npm:2.3.0":
+"sass@npm:^2.3.0":
   version: 2.3.0
   resolution: "sass@npm:2.3.0"
   dependencies:
@@ -3677,7 +3677,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"serve@npm:14.2.8":
+"serve@npm:^14.2.8":
   version: 14.2.8
   resolution: "serve@npm:14.2.8"
   dependencies:
@@ -4463,22 +4463,22 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "ysk-bel@workspace:."
   dependencies:
-    "@11ty/eleventy": "npm:3.2.0"
-    "@axe-core/playwright": "npm:4.14.1"
+    "@11ty/eleventy": "npm:^3.2.0"
+    "@axe-core/playwright": "npm:^4.14.1"
     "@eslint-community/eslint-plugin-eslint-comments": "npm:^4.8.1"
-    "@playwright/test": "npm:1.66.1"
+    "@playwright/test": "npm:^1.66.1"
     "@shopify/prettier-plugin-liquid": "npm:^1.11.9"
     dotenv: "npm:^18.0.10"
-    esbuild: "npm:0.28.2"
+    esbuild: "npm:^0.28.2"
     eslint: "npm:^10.17.0"
     happy-dom: "npm:^21.0.4"
-    lighthouse: "npm:13.9.1"
+    lighthouse: "npm:^13.9.1"
     photoswipe: "npm:^5.4.4"
-    playwright-core: "npm:1.66.1"
+    playwright-core: "npm:^1.66.1"
     postcss: "npm:^8.5.35"
     prettier: "npm:^3.10.3"
-    sass: "npm:2.3.0"
-    serve: "npm:14.2.8"
+    sass: "npm:^2.3.0"
+    serve: "npm:^14.2.8"
     stylelint: "npm:^18.3.0"
     stylelint-config-recess-order: "npm:^7.10.2"
     stylelint-config-standard-scss: "npm:^18.0.0"
