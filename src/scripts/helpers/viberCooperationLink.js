@@ -2,8 +2,9 @@
  * Partnership strip (`cooperation-banner`): Viber’s app link is `viber://` (see `cooperation.js`).
  *
  * SSR uses an HTTPS `href` only so Chromium never requests `viber://` until we know we are on a
- * phone-class client (`userAgentData.mobile` or mobile UA substring). Desktop keeps the CDN URL;
- * mobile swaps `href` and `aria-label` from `data-*` attributes set in Liquid.
+ * phone-class client (`userAgentData.mobile` or mobile UA substring). Desktop keeps the download-page URL
+ * and its `aria-label` warning. Mobile swaps `href` to the chat and drops that warning, so the link is
+ * named by its visible text.
  */
 
 function isLikelyMobileOrTabletClient() {
@@ -16,7 +17,7 @@ function isLikelyMobileOrTabletClient() {
   );
 }
 
-export function initCooperationViberDesktopFallback() {
+export function switchViberLinkToChatOnPhones() {
   if (!isLikelyMobileOrTabletClient()) {
     return;
   }
@@ -27,16 +28,12 @@ export function initCooperationViberDesktopFallback() {
 
   for (const anchor of links) {
     const appHref = anchor.dataset.viberAppHref;
-    const appAria = anchor.dataset.viberAppAriaLabel;
 
     if (!appHref?.startsWith('viber:')) {
       continue;
     }
 
     anchor.href = appHref;
-
-    if (appAria) {
-      anchor.setAttribute('aria-label', appAria);
-    }
+    anchor.removeAttribute('aria-label');
   }
 }

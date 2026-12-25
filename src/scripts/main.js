@@ -11,7 +11,7 @@ import {
   initStockingCarousel,
   initStockingImageSkeletons,
   initVideosShowcaseCarousel,
-  initCooperationViberDesktopFallback,
+  switchViberLinkToChatOnPhones,
 } from '@scripts/helpers/index.js';
 
 /**
@@ -57,7 +57,7 @@ function initCarouselsWhenDomReady() {
   initVideosShowcaseCarousel();
   initStockingCarousel();
   initStockingImageSkeletons();
-  initCooperationViberDesktopFallback();
+  switchViberLinkToChatOnPhones();
 }
 
 if (document.readyState !== 'loading') {

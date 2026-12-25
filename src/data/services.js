@@ -326,7 +326,6 @@ const services = {
               '580px',
             ],
             alt: 'bath house',
-            caption: 'Баня',
             caption: 'Вид на домик с баней и беседку с мангалом',
           },
         },

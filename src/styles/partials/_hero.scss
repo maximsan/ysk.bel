@@ -1,3 +1,5 @@
+@use '../modules/mixins';
+
 /*
  * Home hero: full-bleed photo stage with overlaid copy and CTAs (`hero-section.liquid`).
  *
@@ -49,7 +51,7 @@
   }
 
   &::after {
-    @include paper-grain(0.025);
+    @include mixins.paper-grain(0.025);
 
     z-index: 1;
   }

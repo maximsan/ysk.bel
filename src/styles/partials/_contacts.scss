@@ -1,3 +1,6 @@
+@use '../modules/constants';
+@use '../modules/mixins';
+
 .section-container.contacts {
   /*
    * Contacts + map (`contacts.liquid`): full-bleed lake-stones photo with frosted contact card and map shell.
@@ -6,7 +9,7 @@
    *   • Light mode: hero photo only.
    *   • `prefers-color-scheme: dark`: cool gradient scrim (docs/glossary.md «Scrim») layered over the photo so blue water/stones marry the peat UI palette.
    */
-  $contacts-photo: url('#{$images-path}/stones_1920x1080.webp');
+  $contacts-photo: url('#{constants.$images-path}/stones_1920x1080.webp');
 
   position: relative;
   background-color: var(--color-bg-page);
@@ -85,7 +88,7 @@
         color: var(--color-accent-hover);
       }
 
-      @include outline;
+      @include mixins.outline;
     }
 
     .contact-us__mail,
@@ -123,10 +126,10 @@
       color: var(--black);
       background: var(--creamy-white);
 
-      @include flex-column;
+      @include mixins.flex-column;
 
       .address {
-        @include flex-column;
+        @include mixins.flex-column;
 
         align-self: center;
 
@@ -138,7 +141,7 @@
         }
 
         &-desc {
-          @include flex-column;
+          @include mixins.flex-column;
 
           align-items: center;
           font-size: var(--font-size-base);
@@ -168,12 +171,12 @@
     padding: 6rem 0;
 
     .col-12 {
-      @include flex-column;
+      @include mixins.flex-column;
 
       align-items: center;
 
       .our-contacts {
-        @include flex-column;
+        @include mixins.flex-column;
 
         gap: 0.75rem;
         justify-content: center;
@@ -185,7 +188,7 @@
         margin: 2rem 0;
 
         .address {
-          @include flex-column;
+          @include mixins.flex-column;
 
           align-items: center;
           width: 100%;

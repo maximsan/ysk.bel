@@ -1,3 +1,5 @@
+@use '../modules/mixins';
+
 /*
  * Announcement banner under the header (`info-banner.liquid`; data in `banner.js`).
  * Supports `strip` vs `modal` layouts — modal overlay tokens live in `_tokens.scss`.
@@ -118,7 +120,7 @@
       color: var(--color-accent-hover);
     }
 
-    @include outline;
+    @include mixins.outline;
   }
 
   /*
@@ -169,7 +171,7 @@
       object-fit: contain;
     }
 
-    @include outline;
+    @include mixins.outline;
 
     &:hover,
     &:focus-visible {
@@ -238,7 +240,7 @@
 }
 
 .overlay {
-  @include overlay;
+  @include mixins.overlay;
 }
 
 .info-banner__overlay {

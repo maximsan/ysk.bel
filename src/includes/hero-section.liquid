@@ -46,9 +46,6 @@
             <a
               class='cta cta--primary hero__cta-primary'
               href='{{ meta.heroCta.primary.href }}'
-              {% if meta.heroCta.primary.ariaLabel %}
-                aria-label='{{ meta.heroCta.primary.ariaLabel }}'
-              {% endif %}
             >
               {{- meta.heroCta.primary.label -}}
             </a>
@@ -57,9 +54,6 @@
             <a
               class='cta cta--ghost hero__cta-secondary'
               href='{{ meta.heroCta.secondary.href }}'
-              {% if meta.heroCta.secondary.ariaLabel %}
-                aria-label='{{ meta.heroCta.secondary.ariaLabel }}'
-              {% endif %}
             >
               {{- meta.heroCta.secondary.label -}}
             </a>

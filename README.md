@@ -58,12 +58,12 @@ CI runs `yarn test:unit` in the **build** job on every push/PR.
 
 ### Deploy to the hosting server
 
-Scripts: `deploy`, `deploy:rb` (`./deploy.sh` only), `deploy:all` — see [`package.json`](package.json).
+Script: `deploy` builds the site, then runs `./deploy.sh`. See [`package.json`](package.json).
 
 **GitHub Actions (`main`):** the **deploy** job runs after **build** (including Playwright). It downloads the **`dist/`** artifact from that run, then runs **`deploy.sh`**. Repo secrets (`LOCAL_PATH`, SSH, remote paths) must match the artifact layout (typically `dist` or `./dist`).
 
 ```bash
-yarn run deploy:all
+yarn deploy
 ```
 
 ## Main technologies used in project

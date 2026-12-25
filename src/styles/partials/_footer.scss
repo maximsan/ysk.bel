@@ -1,3 +1,5 @@
+@use '../modules/mixins';
+
 /*
  * Footer closing band (colophon): brand + light in-page links — no messengers.
  * Primary CTAs stay in the cooperation banner. See docs/glossary.md («Colophon footer»).
@@ -17,7 +19,7 @@
   isolation: isolate;
 
   &::after {
-    @include paper-grain(0.028);
+    @include mixins.paper-grain(0.028);
 
     z-index: 0;
   }
